@@ -27,6 +27,29 @@ Hi there! I'm a software developer based in Ho Chi Minh City, Vietnam. I enjoy b
 | [📊 **LLM Usage Viewer**](https://github.com/longnh0411/llm-usage-viewer) | PWA xem thống kê token input/cache/output từ lịch sử ZCode và Claude Code · Rust |
 | [🦙 **Ollama Cloud Usage**](https://github.com/longnh0411/ollama-cloud-usage) | VS Code extension theo dõi mức sử dụng Ollama Cloud theo chu kỳ 5 giờ và tuần · TypeScript |
 
+## 🏢 Organizations
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/august-coffee"><img src="https://avatars.githubusercontent.com/u/361791340?v=4" width="96" height="96" alt="August Coffee organization avatar" /></a>
+        <br />
+        <strong><a href="https://github.com/august-coffee">August - Org</a></strong>
+        <br />
+        <sub>Tổ hợp dự án quản lý quán cafe August - Coffee &amp; Tea</sub>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://github.com/Cowzi-Noti"><img src="https://avatars.githubusercontent.com/u/370537523?v=4" width="96" height="96" alt="Cowzi Noti organization avatar" /></a>
+        <br />
+        <strong><a href="https://github.com/Cowzi-Noti">Cowzi Noti</a></strong>
+        <br />
+        <sub>Chưa có mô tả công khai</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
 ## 📈 GitHub at a glance
 
 <div align="center">
